@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "lets-align",
-      "source": "./",
+      "source": "./plugin",
       "description": "Claude says back what it thinks you're asking for, in its own words, and points out what doesn't add up. Work starts only after you both agree."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "name": "lets-align",
   "displayName": "Let's Align",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Claude says back what it thinks you're asking for, in its own words, and points out what doesn't add up. Work starts only after you both agree.",
   "author": {
     "name": "Alex Hagemeister",
