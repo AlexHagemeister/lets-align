@@ -51,7 +51,7 @@ Then start a new session, and put `/align` in front of whatever is on your mind.
 <details>
 <summary><b>Make it your own</b></summary>
 
-Let's Align is one text file, [`skills/align/SKILL.md`](skills/align/SKILL.md). To change how it works, skip the plugin, copy the `skills/align` folder into `~/.claude/skills/`, and edit your copy. It won't update itself, so your changes stay.
+Let's Align is one text file, [`plugin/skills/align/SKILL.md`](plugin/skills/align/SKILL.md). To change how it works, skip the plugin, copy the `plugin/skills/align` folder into `~/.claude/skills/`, and edit your copy. It won't update itself, so your changes stay.
 
 </details>
 
@@ -169,7 +169,7 @@ let's align before you do anything: I want to rewrite our onboarding emails so t
 
 ## What's in it
 
-Instructions for Claude, in [one file you can read in three minutes](skills/align/SKILL.md). There is no code, nothing runs in the background, and it adds no connections to other services.
+Instructions for Claude, in [one file you can read in three minutes](plugin/skills/align/SKILL.md). There is no code, nothing runs in the background, and it adds no connections to other services.
 
 ## Support
 

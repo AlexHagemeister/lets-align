@@ -24,7 +24,9 @@ jobs:
         run: npm install -g @anthropic-ai/claude-code
 
       - name: Check the plugin
-        run: claude plugin validate . --profile directory --strict
+        run: |
+          claude plugin validate .
+          claude plugin validate ./plugin --profile directory --strict
 
       - name: Install it the way a person would
         run: |
