@@ -1,0 +1,14 @@
+{
+  "name": "lets-align",
+  "description": "Let's Align, a Claude Code plugin.",
+  "owner": {
+    "name": "Alex Hagemeister"
+  },
+  "plugins": [
+    {
+      "name": "lets-align",
+      "source": "./",
+      "description": "Claude says back what it thinks you're asking for, in its own words, and points out what doesn't add up. Work starts only after you both agree."
+    }
+  ]
+}
