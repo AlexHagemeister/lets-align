@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".claude-plugin/icon.png" width="88" alt="">
+<img src="https://github.com/user-attachments/assets/2e2dd02e-4098-463d-a89b-3a65f185f989" width="88" alt="">
 
 # Let's Align
 
@@ -14,8 +14,8 @@ and points out what doesn't add up. Work starts only when you say so.
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/V1N723QW1K)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/pictures/example-dark.webp">
-  <img src="docs/pictures/example-light.webp" alt="Someone asks for an offline mode that is always up to date, with no syncing. Claude answers that all three can't be true, says what it suspects they mean, and asks the question that matters most.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/f4aaf4a4-8523-4717-9499-92a47db9fe8e">
+  <img src="https://github.com/user-attachments/assets/ffd4046b-81be-40bf-b6af-f172fa2d9345" alt="Someone asks for an offline mode that is always up to date, with no syncing. Claude answers that all three can't be true, says what it suspects they mean, and asks the question that matters most.">
 </picture>
 
 <sub>A real reply, shortened. The <a href="#how-it-works">whole conversation</a> is below.</sub>
@@ -173,8 +173,6 @@ Instructions for Claude, in [one file you can read in three minutes](skills/alig
 
 ## Support
 
-Let's Align is free and open source. If it saves you from a wrong turn or two, you can buy me a coffee.
-
-<a href="https://ko-fi.com/V1N723QW1K"><img src="https://storage.ko-fi.com/cdn/brandasset/v2/support_me_on_kofi_red.png" width="240" alt="Support me on Ko-fi"></a>
+Let's Align is free and open source. If it saves you from a wrong turn or two, you can [buy me a coffee](https://ko-fi.com/V1N723QW1K).
 
 MIT license. Made by [Alex Hagemeister](https://alexhagemeister.dev), who also makes [Vault Editor](https://github.com/AlexHagemeister/vault-editor).
