@@ -144,6 +144,29 @@ A real one, run with Claude Opus. Nothing is cut.
 
 You can also just say *let's align* or *make sure you understand what I'm asking*. It's meant to stay out of the way the rest of the time.
 
+**Some to try:**
+
+```
+/align I want to add offline mode to my recipe app so people can cook without wifi. Everything should always be up to date, and it has to be simple, no sync stuff.
+```
+
+```
+/align I want my team to stop having so many meetings, thinking of a weekly meeting about it
+```
+
+```
+let's align before you do anything: I want to rewrite our onboarding emails so they're shorter but also explain every feature
+```
+
+<details>
+<summary><b>If something isn't working</b></summary>
+
+- **`/align` isn't there:** start a new session. Plugins load when a session starts.
+- **Another plugin or skill is also called `align`:** type `/lets-align:align` to get this one.
+- **Claude starts working too soon,** or anything else is off: [open an issue](https://github.com/AlexHagemeister/lets-align/issues) and say what you typed and what happened.
+
+</details>
+
 ## What's in it
 
 Instructions for Claude, in [one file you can read in three minutes](skills/align/SKILL.md). There is no code, nothing runs in the background, and it adds no connections to other services.
